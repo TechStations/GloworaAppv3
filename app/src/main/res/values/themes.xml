@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.Glowora" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#9C3558</item>
+    </style>
+</resources>
